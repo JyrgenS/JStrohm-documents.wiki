@@ -14,3 +14,5 @@ Information
 
 
 ![Flower](https://github.com/JyrgenS/JStrohm-documents/blob/main/maxresdefault.jpg)
+
+[jyrgen.strohm@gmail.com](mailto:jyrgen.strohm@gmail.com)
