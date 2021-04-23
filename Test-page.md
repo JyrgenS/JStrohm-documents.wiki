@@ -1,1 +1,3 @@
-Welcome to the JStrohm-documents wiki!
+# Title of my document - Test page
+## Subtitle
+Information
