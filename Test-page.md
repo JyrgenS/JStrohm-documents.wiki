@@ -12,4 +12,5 @@ Information
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
-![Flowers](https://github.com/JyrgenS/JStrohm-documents/blob/main/maxresdefault.jpghttps://github.com/JyrgenS/JStrohm-ocuments/blob/main/maxresdefault.jpg)
+
+![Flower](https://github.com/JyrgenS/JStrohm-documents/blob/main/maxresdefault.jpg)
